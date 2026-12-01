@@ -1,0 +1,16 @@
+[{
+    "name": "MCHOSE AX5 V2 (Receiver)",
+    "vid": "0x5253",
+    "pid": "0x1020",
+    "usage_page": "0xFF01",
+    "usage": "0x0001",
+    "interface_num": 2
+},
+{
+    "name": "MCHOSE AX5 V2 (Wire)",
+    "vid": "0x5253",
+    "pid": "0x00A1",
+    "usage_page": "0xFF01",
+    "usage": "0x0001",
+    "interface_num": 2
+}]
